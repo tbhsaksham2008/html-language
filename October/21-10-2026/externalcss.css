@@ -1,0 +1,19 @@
+body {
+	font-family: Arial, sans-serif;
+	background-color: #f0f8ff;
+	margin: 20px;
+}
+
+h1 {
+	color: blue;
+	font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+	font-size: medium;
+	background-color: aquamarine;
+}
+
+p {
+	color: #333;
+	font-family:'Courier New', Courier, monospace;
+	font-size:smaller;
+	background-color: blue;
+}

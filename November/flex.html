@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basic Flexbox</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f1f5f9;
+            color: #1e293b;
+        }
+
+        header {
+            padding: 20px;
+            text-align: center;
+            background-color: #2563eb;
+            color: white;
+        }
+
+        main {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 16px;
+            padding: 24px;
+        }
+
+        .card {
+            flex: 1 1 180px;
+            max-width: 240px;
+            padding: 20px;
+            text-align: center;
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px #0000001a;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>My Flexbox Page</h1>
+        <p>These cards are arranged using CSS Flexbox.</p>
+    </header>
+
+    <main>
+        <div class="card">
+            <h2>One</h2>
+            <p>This is the first card.</p>
+        </div>
+        <div class="card">
+            <h2>Two</h2>
+            <p>This is the second card.</p>
+        </div>
+        <div class="card">
+            <h2>Three</h2>
+            <p>This is the third card.</p>
+        </div>
+    </main>
+</body>
+</html>
